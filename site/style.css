@@ -1,0 +1,100 @@
+    :root { color-scheme: light dark; }
+ 
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+ 
+    main { max-width: 125ch; margin: 0 auto; }
+ 
+    reflection {
+        display: flex;
+        padding-top: 30px;
+    }
+
+    iframe {
+        height: 70vh;
+        width: 100vh;
+        display: block;
+        margin: 0;
+        padding-top: 30px;
+     }
+
+    .title {
+        color: white;
+    }
+
+    .navbar {
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: black;
+        padding: 15px;
+    }
+
+    .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        padding-right: 20px;
+    }
+
+    .nav-links a:hover {
+        color: red;
+    }
+
+    .sketchfab-embed-wrapper {
+        display: block;
+        text-align: center;
+    }
+
+    .model-container {
+        width: 100vh;
+        height: 100vh;
+    }
+
+    bodytext {
+            margin: 225px;
+            display: block;
+            text-align: center;
+        }
+
+    .titling {
+        font-size: 60px;
+        font-weight: 700;
+        margin: 0 auto;
+    }
+
+    .reflection-text {
+        padding-left: 50px;
+        font-size: 15px;
+
+    }
+
+    model-viewer {
+        display: flex;
+        justify-content: center;
+        width: 500px;
+        height: 500px;
+    }
+
+    .links {
+        color: darkblue;
+        font-weight: 600;
+        font-size: 18px;
+    }
+
+    .textformat {
+        display: block;
+        text-align: center;
+        margin: 150px 10%;
+        font-size: 15px;
+
+    }
